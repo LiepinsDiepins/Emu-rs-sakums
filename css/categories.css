@@ -1,0 +1,42 @@
+.Categories {
+  max-width: 700px;
+  margin: 60px auto;
+  padding: 24px;
+
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.Categories h1 {
+  margin-top: 0;
+  text-align: center;
+  padding: 10px;
+  background-color: white;
+}
+
+.Categories a {
+  text-decoration: none;
+  color: black;
+}
+
+.Categories a:hover {
+  color: blue;
+}
+
+.Create-cat {
+  background: #c7c6c6;
+
+  width: 120px;
+  padding: 5px;
+  border-radius: 5px;
+}
+
+.Create-cat:hover {
+  background: #ececec;
+  transition: background-color 0.6s ease;
+}
+
+.Create-cat a:hover {
+  color: black !important;
+}

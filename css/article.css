@@ -1,0 +1,56 @@
+.article {
+    display: grid;
+    justify-content: center;
+    margin-top: 50px;
+}
+
+.blog {
+    background: rgb(255, 255, 255);
+    text-align: center;
+    border-radius: 15px;
+    padding: 20px;
+}
+
+.blog label {
+    display: flex;
+    flex-direction: column;
+}
+
+.blog label h3 {
+    text-align: left;
+}
+
+.blog button {
+    padding: 15px 40px;
+    margin: 20px;
+    border-radius: 15px;
+}
+
+.article select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #2a2a3a;
+    border-radius: 8px;
+    color: #cecece;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.95rem;
+    cursor: pointer;
+    outline: none;
+    transition: border-color 0.2s;
+}
+
+.article select option {
+    background: #16161e;
+}
+
+.article label {
+    margin-bottom: 16px;
+    color: black;
+}
+
+.article label h3 {
+    margin: 0 0 8px 0;
+    font-size: 1rem;
+}
+
+
